@@ -3,9 +3,7 @@ name: Release Binaries
 on:
   workflow_dispatch:
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: write   # create the release and upload assets; nothing else is needed
 jobs:
   deploy_binaries:
     name: Build for ${{ matrix.os }} ${{ matrix.target }}
@@ -79,5 +77,6 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: artifacts/*
-        env:
-          GITHUB_TOKEN: ${{ secrets.GH_PAT }}
+          # The built-in token. This used to read secrets.GH_PAT, a secret that never existed,
+          # so it was silently falling back to this anyway — now it says so.
+          token: ${{ github.token }}
