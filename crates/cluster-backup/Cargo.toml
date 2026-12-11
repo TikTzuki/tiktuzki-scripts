@@ -32,7 +32,7 @@ log = "0.4.28"
 # Archive pipeline. tar -> zstd -> age, in that order: encrypted bytes are
 # incompressible, so compression must happen first.
 tar = "0.4"
-zstd = { version = "0.13.3", features = ["zstdmt"] }
+zstd = { version = "0.13.4", features = ["zstdmt"] }
 age = "0.12"
 
 [lints]

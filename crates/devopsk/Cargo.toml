@@ -35,7 +35,7 @@ http = "0.2.12"
 http-body = "0.4.6"
 aws-smithy-runtime-api = "1.9.3"
 bytes = "1.10.1"
-zstd = { version = "0.13.3", features = ["zstdmt"] }
+zstd = { version = "0.13.4", features = ["zstdmt"] }
 
 [lints]
 workspace = true
