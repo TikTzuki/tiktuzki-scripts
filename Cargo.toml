@@ -56,10 +56,10 @@ utoipa-rapidoc = { version = "6" }
 utoipa-scalar = { version = "0" }
 tracing-subscriber = { version = "0.3" }
 tracing-appender = { version = "0.2" }
-console-subscriber = { version = "0.4" }
+console-subscriber = { version = "0.5" }
 paste = "1"
 once_cell = { version = "1" }
 tempfile = { version = "3" }
 envtestkit = "1"
 uuid = { version = "1.19" }
-base64 = { version = "0.22" }
+base64 = { version = "0.23" }
