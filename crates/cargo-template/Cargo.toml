@@ -18,7 +18,7 @@ name = "cargo-template"
 [dependencies]
 clap = { workspace = true }
 anyhow = { workspace = true }
-toml_edit = "0.24.0+spec-1.1.0"
+toml_edit = "0.25.0"
 include_dir = "0.7"
 
 [lints]
